@@ -1,0 +1,104 @@
+<!-- 1-mashq -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>91-masala</title>
+</head>
+<body>
+
+<button onclick="rand()">Random</button>
+
+<script>
+function rand(){
+    alert(Math.floor(Math.random()*100));
+}
+</script>
+
+</body>
+</html>
+<!-- 2-mashq -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>92-masala</title>
+</head>
+<body>
+
+<button onclick="color()">Color</button>
+
+<script>
+function color(){
+    document.body.style.background =
+        "rgb(" + Math.random()*255 + "," + Math.random()*255 + "," + Math.random()*255 + ")";
+}
+</script>
+
+</body>
+</html>
+<!-- 3-mashq -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>93-masala</title>
+</head>
+<body>
+
+<input onkeyup="show(this.value)">
+
+<p id="out"></p>
+
+<script>
+function show(val){
+    document.getElementById("out").innerText = val;
+}
+</script>
+
+</body>
+</html>
+<!-- 4-mashq -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>94-masala</title>
+</head>
+<body>
+
+<input id="item">
+<button onclick="add()">Qo‘sh</button>
+
+<ul id="list"></ul>
+
+<script>
+function add(){
+    let li = document.createElement("li");
+    li.innerText = document.getElementById("item").value;
+    document.getElementById("list").appendChild(li);
+}
+</script>
+
+</body>
+</html>
+<!-- 5-mashq -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>95-masala</title>
+</head>
+<body>
+
+<ul id="list">
+    <li>1</li>
+    <li>2</li>
+</ul>
+
+<button onclick="del()">O‘chirish</button>
+
+<script>
+function del(){
+    let list = document.getElementById("list");
+    list.removeChild(list.lastElementChild);
+}
+</script>
+
+</body>
+</html>
